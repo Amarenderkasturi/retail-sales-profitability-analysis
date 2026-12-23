@@ -1,0 +1,13 @@
+KPI,Value
+Raw Order Rows,9994.0
+Duplicate Rows Removed,1.0
+Clean Order Rows,9993.0
+Total Sales (USD),2296919.49
+Total Profit (USD),286409.08
+Overall Profit Margin (%),12.47
+Loss-Making Order Rows,1870.0
+Loss-Making Orders (%),18.71
+Average Discount (%),15.62
+Avg Profit (Discount > 20%),-97.24
+Avg Profit (Discount <= 20%),49.04
+Next-Month Sales Forecast (USD),69967.01
